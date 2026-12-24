@@ -28,8 +28,6 @@ require("plugins.trouble")
 require("plugins.todo-comments")
 require("plugins.markdown-preview")
 require("plugins.render-markdown")
-require("plugins.sidekick")
-require("plugins.neocursor")
 
 require("plugins.venv-selector")
 require("plugins.nvim-dap")
