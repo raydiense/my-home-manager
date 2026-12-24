@@ -6,6 +6,21 @@
 let
   username = "dychen";
   link = config.lib.file.mkOutOfStoreSymlink;
+  tex = (
+    pkgs-unstable.texliveBasic.withPackages (
+      ps: with ps; [
+        preprint
+        latexmk
+        titlesec
+        marvosym
+        enumitem
+        hyperref
+        fancyhdr
+        ec
+        cm-super
+      ]
+    )
+  );
 in
 {
   imports = [
@@ -61,6 +76,7 @@ in
       gh
       lsix
       nixfmt
+      tex
     ];
 
     homeDirectory = "/Users/${username}";
