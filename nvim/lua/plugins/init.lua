@@ -38,3 +38,4 @@ require("plugins.bufferline")
 require("plugins.lualine")
 
 require("plugins.auto-session")
+require("plugins.vimtex")

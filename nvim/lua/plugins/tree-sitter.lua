@@ -38,9 +38,14 @@ local function treesitter_try_attach(buf, language)
 end
 
 local available_parsers = require("nvim-treesitter").get_available()
+local ignore_filetypes = { "tex" }
 vim.api.nvim_create_autocmd("FileType", {
 	callback = function(args)
 		local buf, filetype = args.buf, args.match
+
+		if vim.tbl_contains(ignore_filetypes, filetype) then
+			return
+		end
 
 		local language = vim.treesitter.language.get_lang(filetype)
 		if not language then
