@@ -59,18 +59,8 @@ in
       uv
       typescript
       gh
-      yarn
-      duckdb
-      coursier
       lsix
-      poetry
       nixfmt
-      google-cloud-sdk
-      ffmpeg
-      pulumi
-      pulumiPackages.pulumi-nodejs
-      claude-code
-      cursor-cli
     ];
 
     homeDirectory = "/Users/${username}";

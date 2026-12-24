@@ -30,7 +30,7 @@
     in
     {
       homeConfigurations = {
-        dylanchen1 = home-manager.lib.homeManagerConfiguration {
+        dychen = home-manager.lib.homeManagerConfiguration {
           inherit pkgs;
           # Pass pkgs-unstable to the home-manager configuration
           extraSpecialArgs = {

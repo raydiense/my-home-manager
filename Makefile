@@ -1,11 +1,11 @@
 .PHONY: switch install update clean
 
 switch:
-	home-manager switch --flake .#dylanchen1
+	home-manager switch --flake .#dychen
 
 install:
-	nix --extra-experimental-features 'nix-command flakes' \
-		run home-manager/release-25.05 -- switch -b backup --flake .#dylanchen1
+	NIX_CONFIG="experimental-features = nix-command flakes" \
+		nix run home-manager/release-25.05 -- switch -b backup --flake .#dychen
 	exec zsh -l
 
 update:

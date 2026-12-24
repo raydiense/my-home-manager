@@ -4,7 +4,7 @@ Personal Nix Home Manager config.
 
 ## Setup
 
-1. Install Nix: <https://nixos.org/download/>
+1. Install Determinate Nix: <https://determinate.systems/>
 2. Clone this repo to `~/my-home-manager`
 3. `make install`
 
