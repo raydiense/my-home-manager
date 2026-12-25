@@ -77,6 +77,7 @@ in
       lsix
       nixfmt
       tex
+      ncurses
     ];
 
     homeDirectory = "/Users/${username}";
@@ -88,6 +89,9 @@ in
         config:
           MD013: false
       '';
+    };
+    sessionVariables = {
+      TERMINFO_DIRS = "$HOME/.nix-profile/share/terminfo:/usr/share/terminfo";
     };
   };
 }
