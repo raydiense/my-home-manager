@@ -79,7 +79,17 @@ local servers = {
 			fixKind = "all",
 		},
 	},
-	nil_ls = {},
+	nil_ls = {
+		settings = {
+			["nil"] = {
+				nix = {
+					flake = {
+						autoArchive = true,
+					},
+				},
+			},
+		},
+	},
 	marksman = {},
 	-- Special Lua Config, as recommended by neovim help docs
 	lua_ls = {
